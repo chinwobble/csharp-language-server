@@ -1,5 +1,13 @@
 # TODO
 
+## Tests: reuse parked server processes across fixtures
+
+See `plans/test-server-process-reuse.md`: end the session with a `$/csharp/reset` request
+instead of killing the server, park the bare process and hand it to the next boot — measured
+~45 % faster per boot, ~40 s off a full local run.
+
+---
+
 ## Bump Microsoft.Build.Locator version
 
 ## Razor markup support
